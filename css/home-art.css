@@ -1,0 +1,187 @@
+/* Neon artwork treatment, scoped to the home page. */
+.neon-home {
+    --background-color: #050a20;
+    --primary-color: #6cf5ff;
+    --primary-light: #b3faff;
+    --primary-dark: #090e29;
+    --secondary-color: #70f2ff;
+    --text-color: #edf4ff;
+    --text-light: #b9c8e2;
+    --gray: #344061;
+    --gray-light: #101a35;
+
+    background: var(--background-color);
+}
+
+.neon-home .header {
+    background: #080d23;
+    border-bottom: 1px solid #344061;
+}
+
+.neon-home .logo {
+    width: min(240px, 100%);
+}
+
+.neon-home .logo h1 {
+    margin-bottom: 4px;
+}
+
+.neon-home .brand-art {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.neon-home .tagline {
+    font-size: 12px;
+}
+
+.neon-home .main-content {
+    padding-top: 0;
+}
+
+.neon-home .hero {
+    background-color: #050a20;
+    background-image: linear-gradient(90deg, rgb(5 10 32 / 96%), rgb(5 10 32 / 68%)), url('../assets/images/desktop.jpg');
+    background-image: linear-gradient(90deg, rgb(5 10 32 / 96%), rgb(5 10 32 / 68%)), image-set(url('../assets/images/desktop.webp') type('image/webp'), url('../assets/images/desktop.jpg') type('image/jpeg'));
+    background-position: center;
+    background-size: cover;
+    padding-block: 64px;
+    border-bottom: 1px solid #344061;
+}
+
+.neon-home .hero .container > div {
+    min-width: 0;
+}
+
+.neon-home .hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #44627b;
+}
+
+.neon-home .btn-primary,
+.neon-home .btn-secondary:hover {
+    color: #050a20;
+}
+
+.neon-home .btn-secondary {
+    background: #0a122c;
+    border-color: #70f2ff;
+    color: #70f2ff;
+}
+
+.neon-home .btn-secondary:hover {
+    background: #70f2ff;
+}
+
+/* The local Font Awesome subset defines glyph variables but no pseudo-elements. */
+.neon-home .fas::before,
+.neon-home .fab::before {
+    content: var(--fa);
+}
+
+.neon-home .fa-images {
+    --fa: '\f03e';
+}
+
+.neon-home .biography,
+.neon-home .soundcloud,
+.neon-home .social {
+    background: #080f28;
+}
+
+.neon-home .radio-show {
+    background: #0a122c;
+}
+
+.neon-home .radio-shows {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+.neon-home .collectibles-intro {
+    max-width: 680px;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-xl);
+}
+
+.neon-home .collectibles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-large);
+}
+
+.neon-home .collectible-card {
+    min-width: 0;
+    background: #0a122c;
+    border: 1px solid #344061;
+    border-radius: var(--border-radius-large);
+    overflow: hidden;
+}
+
+.neon-home .collectible-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.neon-home .collectible-card figcaption {
+    padding: var(--spacing-large);
+    color: #edf4ff;
+    font-size: var(--font-size-large);
+    font-weight: 700;
+}
+
+.neon-home .social-icon {
+    background: #172a49;
+}
+
+.neon-home .footer p,
+.neon-home .footer-links a,
+.neon-home .footer-bottom {
+    color: var(--text-light);
+}
+
+.neon-home a:focus-visible {
+    outline: 3px solid #ffcd27;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .neon-home .header {
+        position: static;
+    }
+
+    .neon-home .collectibles-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .neon-home .hero {
+        padding-block: var(--spacing-xl);
+    }
+
+    .neon-home .hero-buttons {
+        flex-wrap: wrap;
+    }
+}
+
+@media print {
+    .neon-home,
+    .neon-home .hero,
+    .neon-home .biography,
+    .neon-home .soundcloud,
+    .neon-home .social,
+    .neon-home .collectible-card {
+        background: white;
+        color: black;
+    }
+
+    .neon-home h2,
+    .neon-home .collectibles-intro,
+    .neon-home .collectible-card figcaption {
+        color: black;
+    }
+}

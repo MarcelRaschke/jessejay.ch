@@ -4,7 +4,7 @@
  * (mit Cache-Fallback) fuer HTML-Seiten.
  */
 
-const CACHE_VERSION = 'jessejay-v2';
+const CACHE_VERSION = 'jessejay-v3';
 const CACHE_CORE = `${CACHE_VERSION}-core`;
 const CACHE_RUNTIME = `${CACHE_VERSION}-runtime`;
 
@@ -18,6 +18,7 @@ const CORE_ASSETS = [
   './contact.html',
   './gallery.html',
   './css/style.css',
+  './css/home-art.css',
   './js/main.js',
   './assets/fonts/css/fontawesome.min.css',
   './assets/fonts/webfonts/fa-solid-900.woff2',
