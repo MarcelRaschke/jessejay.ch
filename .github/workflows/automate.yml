@@ -58,6 +58,7 @@ jobs:
           npm run format:json
       
       - name: Commit changes
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config --global user.name "Automation Bot"
           git config --global user.email "bot@jessejay.ch"
@@ -74,6 +75,7 @@ jobs:
   deploy:
     name: Deploy to GitHub Pages
     needs: validate-and-generate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     
     permissions:
