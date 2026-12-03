@@ -68,7 +68,7 @@ domReady(function() {
     
     // Lazy loading for images
     if ('loading' in HTMLImageElement.prototype) {
-        const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+        const lazyImages = document.querySelectorAll('img[loading="lazy"][data-src]');
         lazyImages.forEach(img => {
             img.src = img.dataset.src;
         });

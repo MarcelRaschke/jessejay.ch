@@ -20,17 +20,21 @@
     
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home-art.css">
     
     <!-- Font Awesome (local subset) -->
     <link rel="preload" as="style" href="assets/fonts/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/fonts/css/fontawesome.min.css">
 </head>
-<body>
+<body class="neon-home">
     <!-- Header with Navigation -->
     <header class="header">
         <div class="container">
             <div class="logo">
-                <h1><a href="index.html">DJ Jesse Jay</a></h1>
+                <h1><a href="index.html"><picture>
+                    <source srcset="assets/images/logo_boot.webp" type="image/webp">
+                    <img class="brand-art" src="assets/images/logo_boot.jpg" width="800" height="389" alt="DJ Jesse Jay – OS 1.0">
+                </picture></a></h1>
                 <p class="tagline">Progressive Music Attack since 1997</p>
             </div>
             
@@ -70,7 +74,10 @@
                     </div>
                 </div>
                 <div class="hero-image">
-                    <img src="assets/images/dj-placeholder.jpg" alt="DJ Jesse Jay" onerror="this.style.display='none'">
+                    <picture>
+                        <source srcset="assets/images/hero.webp" type="image/webp">
+                        <img src="assets/images/hero.jpg" width="1920" height="1080" fetchpriority="high" alt="Neonbeleuchtetes DJ-Pult mit zwei Plattenspielern unter einem schwebenden Hologrammwürfel">
+                    </picture>
                 </div>
             </div>
         </section>
@@ -149,6 +156,29 @@
             </div>
         </section>
 
+        <section id="collectibles" class="section collectibles" aria-labelledby="collectibles-title">
+            <div class="container">
+                <h2 id="collectibles-title">Collectibles</h2>
+                <p class="collectibles-intro">Zwei digitale Kunstmotive zwischen Clubkultur, Radiowellen und Retro-Futurismus.</p>
+                <div class="collectibles-grid">
+                    <figure class="collectible-card">
+                        <picture>
+                            <source srcset="assets/images/nft-1.webp" type="image/webp">
+                            <img src="assets/images/nft-1.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="Isometrisches Voxel-DJ-Pult mit goldenen Details und leuchtendem Equalizer in einem Neonrahmen">
+                        </picture>
+                        <figcaption>Futuristic Turntable</figcaption>
+                    </figure>
+                    <figure class="collectible-card">
+                        <picture>
+                            <source srcset="assets/images/nft-2.webp" type="image/webp">
+                            <img src="assets/images/nft-2.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="Retro-Radioturm mit cyanfarbenen Streben und goldener Antenne vor einer nächtlichen Neon-Stadt">
+                        </picture>
+                        <figcaption>Vintage Radio Tower</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
         <!-- Social Media Section -->
         <section class="section social">
             <div class="container">
@@ -204,7 +234,7 @@
             </div>
             <div class="footer-bottom">
                 <p>The tracks in the videos are not free to use. If you'd like to use the music, please contact the Artist or Label.</p>
-                <p>All Backgrounds & Sounds that we use are licensed CC by 4.0.</p>
+                <p>Bildnachweise: <a href="assets/images/ARTWORK.md">Startseiten-Artwork</a></p>
                 <p>This site is made with open source. Apache License Version 2.0.</p>
             </div>
         </div>
