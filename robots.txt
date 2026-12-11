@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://djjessejay.ch/sitemap.xml
+Sitemap: https://marcelraschke.github.io/jessejay.ch/sitemap.xml
 
 # Crawl-delay für Suchmaschinen
 Crawl-delay: 2

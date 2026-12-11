@@ -9,6 +9,8 @@ Die Website liefert alle Motive lokal als WebP mit JPEG-Fallback aus. Google Pho
 | `hero` | Neu mit OpenAI Image Generation erstellt, 2026-12-03 | 1920 × 1080 |
 | `nft-1` | Neu mit OpenAI Image Generation erstellt, 2026-12-03 | 1024 × 1024 |
 | `nft-2` | Neu mit OpenAI Image Generation erstellt, 2026-12-03 | 1024 × 1024 |
+| `nft-3` | Neu mit OpenAI Image Generation erstellt, 2026-12-11 | 1024 × 1024 |
+| `nft-4` | Neu mit OpenAI Image Generation erstellt, 2026-12-11 | 1024 × 1024 |
 
 Album: https://photos.app.goo.gl/bb1un2PToYGzHQK57
 
@@ -26,5 +28,7 @@ Das Hero wurde mit 1672 × 941 Pixeln generiert und proportional mit minimalem d
 - Hero: zwei schwebende Plattenspieler mit Mixer und transparentem Hologrammwürfel, Nachtblau, Cyan/Magenta, Perspektivraster und dezente Scanlines, ohne Schrift.
 - Futuristic Turntable: isometrisches Voxel-DJ-Pult mit Goldakzenten, Neon-Equalizer und vollständig sichtbarem Pixelrahmen.
 - Vintage Radio Tower: isometrischer Radioturm mit cyanfarbenen Streben und goldener Antenne vor einer Neon-Stadt, passender Pixelrahmen.
+- Neon Headphones: schwebende Voxel-DJ-Kopfhörer mit goldenen Bügeln, cyanfarbenen Leuchtringen und magentafarbenen Schallwellen über einer Neonplattform.
+- Voxel Synthesizer: isometrische Klaviatur mit modularer Rückwand, goldenen Reglern, cyanfarbenen Patchkabeln und magentafarbenen Sequenzer-Pads.
 
 Die Galerie zeigt digitale Kunst. Die Dateinamen begründen keine Tokenisierung, Edition, Blockchain-Zuordnung oder Kaufmöglichkeit. Eine separate CC-Lizenz für diese neuen Motive wird hier nicht erklärt.

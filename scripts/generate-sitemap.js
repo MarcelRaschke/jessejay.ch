@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Website-Basis-URL
-const BASE_URL = 'https://djjessejay.ch';
+const BASE_URL = require('../package.json').homepage.replace(/\/$/, '');
 
 // Pfade
 const eventsPath = path.join(__dirname, '..', 'data', 'events.json');

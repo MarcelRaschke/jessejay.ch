@@ -127,6 +127,6 @@ Diese Website ist Open Source und steht unter der **Apache License 2.0**.
 
 ---
 
-**Kontakt**: [E-Mail](mailto:info@djjessejay.ch) | **Website**: [djjessejay.ch](https://djjessejay.ch)
+**Kontakt**: [E-Mail](mailto:info@djjessejay.ch) | **Website**: [GitHub Pages](https://marcelraschke.github.io/jessejay.ch/)
 
 *Made with ❤️ and Progressive Music*
